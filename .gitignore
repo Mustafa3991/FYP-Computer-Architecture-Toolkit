@@ -1,18 +1,19 @@
 # Flutter
-computer_architecture_toolkit/build/
-computer_architecture_toolkit/.dart_tool/
-computer_architecture_toolkit/.idea/
-*.lock
+build/
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
 
-# ASP.NET
-CA_ToolKit_API/bin/
-CA_ToolKit_API/obj/
-CA_ToolKit_API/packages/
+# Windows / IDE
 .vs/
+*.iml
 
-# Git
-.git/
+# .NET
+bin/
+obj/
+packages/
 
 # OS
-Thumbs.db
 .DS_Store
+Thumbs.db
