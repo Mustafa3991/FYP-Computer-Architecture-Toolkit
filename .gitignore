@@ -1,0 +1,18 @@
+# Flutter
+computer_architecture_toolkit/build/
+computer_architecture_toolkit/.dart_tool/
+computer_architecture_toolkit/.idea/
+*.lock
+
+# ASP.NET
+CA_ToolKit_API/bin/
+CA_ToolKit_API/obj/
+CA_ToolKit_API/packages/
+.vs/
+
+# Git
+.git/
+
+# OS
+Thumbs.db
+.DS_Store
